@@ -6,7 +6,7 @@ import Skeleton from "../Components/Skeleton";
 import Pagination from "../Components/pagination";
 import "../Styles/BlogList.css";
 
-const POSTS_PER_PAGE = 11;
+const POSTS_PER_PAGE = 12;
 
 const BlogList = () => {
   const [posts, setPosts] = useState([]);
@@ -44,11 +44,6 @@ const BlogList = () => {
     setCurrentPage(page);
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
-
-  const handleclick = () => {
-    alert("Thanks for subscribing, we will keep you updated!");
-  }
-
 
 
   return (
@@ -93,14 +88,7 @@ const BlogList = () => {
           />
         )}
 
-        <form class="form">
-        <span class="title">Subscribe to our newsletter.</span>
-        <p class="description">Stay updated with the latest articles and exclusive content.</p>
-        <div>
-          <input placeholder="Enter your email" type="email" name="email" id="email-address"/>
-          <button type="submit" onClick={handleclick}>Subscribe</button>
-        </div>
-      </form>
+      
 
       </div>
     </>

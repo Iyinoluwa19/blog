@@ -17,8 +17,8 @@ const ContactUS = () => {
         <div className="contact-info">
           <h2>Contact Information</h2>
           <p>Email: idowuiyin@gmail.com</p>
-          <p>Phone: +123 456 7890</p>
-          <p>Address: 123 Tech Street, Innovation City, Country</p>
+          <p>Phone: +234 905 621 7271</p>
+          <p>Address: 123 Tech Street, Yabatech, Lagos</p>
         </div>
         </div>
 

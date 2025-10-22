@@ -97,10 +97,6 @@ body{
     border-radius: 12px;
     padding: 30px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-
-
-    /* transition: all 0.3s ease;
-    opacity: 0; */
   }
 
   .topic-card:hover{
@@ -194,8 +190,13 @@ body{
     font-size: 1rem;
   }
 
+  .hero-button {
+    font-size: 14px;
+  }
+
   .hero-numbers{
-    margin-bottom: 30px;
+    margin: 0px 0 10px 0;
+    gap: 40px;
   }
 
   .what-we-cover{
@@ -219,8 +220,4 @@ body{
   .topics-grid {
     grid-template-columns: 1fr;
   } 
-}
-
-@media screen and (max-width: 420px) {
-  
 }

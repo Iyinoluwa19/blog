@@ -7,47 +7,12 @@ import { FaBookOpen } from "react-icons/fa6";
 import { FaUsers } from "react-icons/fa";
 import { FaChartLine } from "react-icons/fa";
 import { FaCode, FaRobot, FaCloud, FaLaptopCode, FaBriefcase } from "react-icons/fa";
-import { useState, useEffect, useRef } from 'react';
+
 import { IoMdTrendingUp } from "react-icons/io";
 
 
 const Hero = () => {
-  const [isHeroVisible, setIsHeroVisible] = useState(false);
-  const coverSectionRef = useRef(null);
-  const numbersSectionRef = useRef(null);
 
-  useEffect(() => {
-    // Animate hero on mount
-    setTimeout(() => setIsHeroVisible(true), 100);
-    const observerOptions = {
-      threshold: 0.1,
-      rootMargin: '0px'
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, observerOptions);
-
-    if (coverSectionRef.current) {
-      observer.observe(coverSectionRef.current);
-    }
-    if (numbersSectionRef.current) {
-      observer.observe(numbersSectionRef.current);
-    }
-
-    return () => {
-      if (coverSectionRef.current) {
-        observer.unobserve(coverSectionRef.current);
-      }
-      if (numbersSectionRef.current) {
-        observer.unobserve(numbersSectionRef.current);
-      }
-    };
-  }, []);
 
   const topics = [
     {
@@ -84,7 +49,7 @@ const Hero = () => {
 
   return (
     <div className="hero">
-      <div className={`hero-title ${isHeroVisible ? 'hero-visible' : ''}`}>
+      <div className="hero-title">
         <div className="hero-header">
         <h1>INSPIRE  & <span className='span'> INFORM</span></h1>
         <p>Discover thought-provoking articles about technology, design, and innovation from industry experts and passionate creators.</p>
@@ -92,7 +57,7 @@ const Hero = () => {
         <Link to="/bloglists" className="hero-button"><Discover/></Link>
         </div>
 
-        <div className="hero-numbers animate-on-scroll" ref={numbersSectionRef}>
+        <div className="hero-numbers ">
         <div className="number-item">
           <FaBookOpen className="number-icon" />
           <div className="number-content">
@@ -124,7 +89,7 @@ const Hero = () => {
       
       
 
-      <div className="what-we-cover animate-on-scroll" ref={coverSectionRef}>
+      <div className="what-we-cover " >
         <div className="cover-header">
           <h2>What We Cover</h2>
           <p>Dive into a world of technology and AI topics</p>

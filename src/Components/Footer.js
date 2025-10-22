@@ -12,25 +12,25 @@ const Footer = () => {
     alert("Thanks for subscribing, we will keep you updated!");
   }
     return ( 
-        <footer className="footer">
-          
-          <div className="footer-header">
-
-          <div className="footer-title">
-            <h1>IYINS BLOGS</h1>
-            <p className="footer-subheader">Discover thought-provoking articles about technology, design, and innovation from industry experts and passionate creators.</p>
-          </div>        
+                <footer className="footer">
                   
-        <form className="form">
-          <span className="title">Subscribe to our newsletter.</span>
-          <p className  ="description">Stay updated with the latest articles and exclusive content.</p>
-        <div>
-          <input placeholder="Enter your email" type="email" name="email" id="email-address"/>
-           <button type="submit" onClick={handleclick}>Subscribe</button>
-        </div>
-        </form>
+                  <div className="footer-header">
 
-        </div>
+                  <div className="footer-title">
+                    <h1>IYINS BLOGS</h1>
+                    <p className="footer-subheader">Discover thought-provoking articles about technology, design, and innovation from industry experts and passionate creators.</p>
+                  </div>        
+                          
+                <form className="form">
+                    <span className="title">Subscribe to our newsletter.</span>
+                     <p className  ="description">Stay updated with the latest articles and exclusive content.</p>
+                <div>
+                  <input placeholder="Enter your email" type="email" name="email" id="email-address"/>
+                  <button type="submit" onClick={handleclick}>Subscribe</button>
+                </div>
+                </form>
+
+                </div>
       
                 <div className="footer-nav">
 
